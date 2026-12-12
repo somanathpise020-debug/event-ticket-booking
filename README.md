@@ -161,8 +161,8 @@ npm.cmd run build
 
 The production frontend output is written to `dist/frontend`.
 
-## AI usage disclosure
+## My AI Usage
 
-ChatGPT and GitHub Copilot in VS Code were used as AI assistants during this project. They helped interpret requirements, discuss implementation choices, draft and refine code and tests, and review test/build results. The developer remains responsible for reviewing the generated work and running the documented checks. The backend API remains the source of truth for access control, validation, booking totals, and seat availability.
+ChatGPT was used for guidance, planning, debugging, and understanding implementation choices and existing project behavior. GitHub Copilot in VS Code was used for coding assistance, code suggestions, and project development. The developer remains responsible for reviewing the work and running the documented checks. This disclosure does not claim that either tool independently generated or completed the application. The backend API remains the source of truth for access control, validation, booking totals, and seat availability.
 
-The assessment's original-conversation exports belong in `prompts/`. No conversation exports are included here; do not treat this disclosure or a summary as an export. Add only genuine exports, preserve their provenance, and remove secrets or personal data before sharing.
+The six ChatGPT conversation links are provided in [prompts/CHATGPT_SESSIONS.md](prompts/CHATGPT_SESSIONS.md). These links are references, not exported transcripts. Full conversation transcripts are not currently included in this repository, and the full chat history has not been submitted. Add only genuine exports, preserve their provenance, and remove secrets or personal data before sharing.
