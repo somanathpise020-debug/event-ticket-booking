@@ -179,7 +179,16 @@ The production frontend output is written to `dist/frontend`.
 
 ChatGPT was used for guidance, planning, debugging, and understanding implementation choices and existing project behavior. GitHub Copilot in VS Code was used for coding assistance, code suggestions, and project development. The developer remains responsible for reviewing the work and running the documented checks. This disclosure does not claim that either tool independently generated or completed the application. The backend API remains the source of truth for access control, validation, booking totals, and seat availability.
 
-The six ChatGPT conversation links are provided in [prompts/CHATGPT_SESSIONS.md](prompts/CHATGPT_SESSIONS.md). These links are references, not exported transcripts. Full conversation transcripts are not currently included in this repository, and the full chat history has not been submitted. Add only genuine exports, preserve their provenance, and remove secrets or personal data before sharing.
+The six ChatGPT conversation links are provided in [prompts/CHATGPT_SESSIONS.md](prompts/CHATGPT_SESSIONS.md). The following files under `prompts/` contain manually copied conversation contents from those shared links; they are not original ChatGPT data export files:
+
+- [CHATGPT_CONVERSATION_01.md](prompts/CHATGPT_CONVERSATION_01.md)
+- [CHATGPT_CONVERSATION_02.md](prompts/CHATGPT_CONVERSATION_02.md)
+- [CHATGPT_CONVERSATION_03.md](prompts/CHATGPT_CONVERSATION_03.md)
+- [CHATGPT_CONVERSATION_04.md](prompts/CHATGPT_CONVERSATION_04.md)
+- [CHATGPT_CONVERSATION_05.md](prompts/CHATGPT_CONVERSATION_05.md)
+- [CHATGPT_CONVERSATION_06.md](prompts/CHATGPT_CONVERSATION_06.md)
+
+An official ChatGPT data export was requested but had not yet been received at the time of submission. These manually copied files are not claimed to be official exports or a complete account history. Preserve their provenance and remove secrets or personal data before sharing.
 
 ### GitHub Copilot Chat History
 
