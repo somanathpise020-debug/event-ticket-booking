@@ -180,3 +180,7 @@ The production frontend output is written to `dist/frontend`.
 ChatGPT was used for guidance, planning, debugging, and understanding implementation choices and existing project behavior. GitHub Copilot in VS Code was used for coding assistance, code suggestions, and project development. The developer remains responsible for reviewing the work and running the documented checks. This disclosure does not claim that either tool independently generated or completed the application. The backend API remains the source of truth for access control, validation, booking totals, and seat availability.
 
 The six ChatGPT conversation links are provided in [prompts/CHATGPT_SESSIONS.md](prompts/CHATGPT_SESSIONS.md). These links are references, not exported transcripts. Full conversation transcripts are not currently included in this repository, and the full chat history has not been submitted. Add only genuine exports, preserve their provenance, and remove secrets or personal data before sharing.
+
+### GitHub Copilot Chat History
+
+GitHub Copilot was used for coding assistance and development support. The original Copilot Chat conversations for this project could not be recovered. The `prompts/copilot/` directory contains the only available session metadata file, which does not contain conversation messages. No conversations were recreated or fabricated.
