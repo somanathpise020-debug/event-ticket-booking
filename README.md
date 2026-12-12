@@ -183,4 +183,9 @@ The six ChatGPT conversation links are provided in [prompts/CHATGPT_SESSIONS.md]
 
 ### GitHub Copilot Chat History
 
-GitHub Copilot was used for coding assistance and development support. The original Copilot Chat conversations for this project could not be recovered. The `prompts/copilot/` directory contains the only available session metadata file, which does not contain conversation messages. No conversations were recreated or fabricated.
+GitHub Copilot was used for coding assistance and development support. Two original project-related Copilot session logs were recovered and are included in `prompts/copilot/`:
+
+- [Session 09d186a0](prompts/copilot/09d186a0-28e8-45dd-9a99-a988202ee6a0/events.jsonl)
+- [Session d9361587](prompts/copilot/d9361587-16b4-4aa3-9acc-b3d754588dc2/events.jsonl)
+
+These are the two recovered original logs; this does not claim that every Copilot conversation was recovered. No conversations were recreated or fabricated.
