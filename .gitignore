@@ -1,9 +1,26 @@
 
 node_modules/
 dist/
+frontend/dist/
 .env
 .env.*
 !.env.example
+*.env
+.npmrc
+.npmrc.*
+!.npmrc.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+secrets/
 coverage/
+data/
+*.db
+*.db-*
+*.sqlite*
 *.log
+*.tsbuildinfo
+.vitest/
 .DS_Store
