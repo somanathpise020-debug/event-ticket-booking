@@ -2,6 +2,20 @@
 
 A full-stack event ticket booking application built for the Incubyte Software Craftsperson Apprentice assessment. The backend is an Express/TypeScript REST API with persistent SQLite storage. The frontend is a responsive React single-page application that uses the existing API.
 
+## Application Screenshots
+
+![Main Application Page](screenshots/main.png)
+
+*Main Application Page*
+
+![Registration Page](screenshots/create.png)
+
+*Registration Page*
+
+![Login Page](screenshots/log%20in%20.png)
+
+*Login Page*
+
 ## Features
 
 - User registration and login with bcrypt password hashing and signed JWT authentication.
